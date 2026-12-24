@@ -1,35 +1,39 @@
+@font-face{font-family:"Montserrat";src:url("../fonts/montserrat.woff2") format("woff2");font-weight:100 900;font-display:swap}
 :root{
-  --blue:#001489; --blue-dark:#000c52; --green:#007749; --gold:#FFB81C;
+  --blue:#00247d; --blue-dark:#00134a; --green:#007749; --gold:#ffb81c; --red:#e03c31;
   --ink:#1b1f2a; --muted:#5a6070; --bg:#ffffff; --soft:#f4f6fb; --line:#e3e7f0;
   --radius:16px; --max:1120px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
 img{max-width:100%;display:block}
 a{color:var(--blue)}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
 section{padding:72px 0}
+h1,h2,h3,.btn,.eyebrow,.nav a,.award,.price{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 h1,h2,h3{line-height:1.2;margin:0 0 .5em}
-h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.02em}
+h1{font-weight:800;font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.02em}
 h2{font-size:clamp(1.6rem,3.5vw,2.3rem);letter-spacing:-.01em}
 h3{font-size:1.2rem}
 .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:.8em}
 .lead{font-size:1.15rem;color:var(--muted);max-width:640px}
 
 /* header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:1.35rem;color:var(--blue);text-decoration:none;letter-spacing:-.01em}
-.logo span{color:var(--green)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo img{height:68px;width:auto}
 .nav{display:flex;gap:22px;align-items:center}
 .nav a:not(.btn){text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
 .nav a:not(.btn):hover{color:var(--blue)}
-@media (max-width:760px){.nav a:not(.btn){display:none}}
+@media (max-width:760px){.nav a:not(.btn){display:none}.site-header .wrap{height:72px}.logo img{height:58px}}
+
+/* brand stripe: the four colours of the logo */
+.stripe{height:6px;background:linear-gradient(90deg,var(--blue) 0 25%,var(--red) 25% 50%,var(--green) 50% 75%,var(--gold) 75% 100%)}
 
 /* buttons */
 .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,20,137,.18)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,36,125,.18)}
 .btn-gold{background:var(--gold);color:var(--blue-dark)}
 .btn-blue{background:var(--blue);color:#fff}
 .btn-ghost{border:2px solid #fff;color:#fff}
@@ -102,4 +106,5 @@ blockquote{margin:24px 0 0;padding:16px 20px;border-left:4px solid var(--gold);b
 footer{background:var(--blue-dark);color:#c9d0f0;padding:36px 0;font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 footer a{color:#fff}
+.footer-logo img{height:110px;width:auto}
 footer .note{width:100%;opacity:.7;font-size:.8rem}
